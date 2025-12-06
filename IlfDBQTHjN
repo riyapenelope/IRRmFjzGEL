@@ -1,0 +1,19 @@
+```python
+import random
+
+words = ["apple", "banana", "orange", "grape", "strawberry"]
+chosen_word = random.choice(words)
+
+print("The chosen word is:", chosen_word)
+
+if chosen_word == "apple":
+    print("This is a fruit")
+elif chosen_word == "banana":
+    print("This is a fruit")
+elif chosen_word == "orange":
+    print("This is a fruit")
+elif chosen_word == "grape":
+    print("This is a fruit")
+elif chosen_word == "strawberry":
+    print("This is a fruit")
+```
